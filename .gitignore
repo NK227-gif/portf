@@ -1,0 +1,9 @@
+.env
+node_modules
+dist
+.astro
+.idea
+.DS_Store
+public/projects/action-tracker.jpg
+public/projects/news-section.jpg
+public/projects/user-engagement.jpg

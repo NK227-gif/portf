@@ -1,0 +1,27 @@
+---
+import { site } from "../data/site.js";
+import { render } from "../lib/render.js";
+import "../styles/global.css";
+const html = render(site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={`${site.name}, ${site.role} at ${site.company}`} />
+    <title>{site.name} | {site.role}</title>
+    <meta name="theme-color" content="#0a0e14" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${site.name} | ${site.role}`} />
+    <meta property="og:description" content={site.tagline} />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0e14'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='%235eead4'%3E%26lt;/%26gt;%3C/text%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <Fragment set:html={html} />
+    <script>
+      import "../scripts/main.js";
+    </script>
+  </body>
+</html>
