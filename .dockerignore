@@ -1,0 +1,11 @@
+.git
+.idea
+.DS_Store
+.astro
+dist
+src
+public
+**/node_modules
+**/.env
+**/.env.*
+!**/.env.example
