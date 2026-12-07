@@ -223,3 +223,11 @@ section:nth-of-type(odd) .deco { animation-direction: reverse; }
 .form-status { min-height: 1.4em; font-size: .9rem; color: var(--muted); }
 .form-status[data-state="ok"] { color: var(--accent); }
 .form-status[data-state="error"] { color: #fca5a5; }
+
+/* hero portrait */
+.hero-side { display: flex; flex-direction: column; align-items: center; gap: 22px; width: 100%; }
+.avatar { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; object-position: center top; border: 3px solid var(--accent); box-shadow: 0 0 0 6px rgba(94,234,212,.15), 0 18px 50px rgba(0,0,0,.45); background: #fff; }
+.hero-side .code-card { width: 100%; }
+@media (max-width: 780px) { .avatar { width: 160px; height: 160px; } }
+.hero > *, .hero-side { min-width: 0; }
+.code-card pre { max-width: 100%; }

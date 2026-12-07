@@ -3,6 +3,7 @@ export const site = {
   name: "Nitesh Kumawat",
   handle: "Nitesh Kumawat",
   currently: "end-to-end product engineering",
+  photo: "/profile.jpg", // set to "" to hide the portrait
   headerParts: ["IIT Dharwad", "2026"], // shown after the name in the top bar, separated by dots
   role: "Full Stack Developer",
   company: "Khushi Baby",

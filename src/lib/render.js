@@ -75,6 +75,8 @@ export function render(s) {
         ${s.resume && s.resume !== "#" ? `<a class="btn" href="${esc(s.resume)}">Resume</a>` : ""}
       </div>
     </div>
+    <div class="hero-side">
+    ${s.photo ? `<img class="avatar" src="${esc(s.photo)}" alt="Portrait of ${esc(s.name)}" width="320" height="320" />` : ""}
     <div class="code-card" aria-hidden="true">
       <div class="code-bar"><i></i><i></i><i></i><span>developer.ts</span></div>
 <pre><code><span class="k">const</span> <span class="v">developer</span> = {
@@ -85,6 +87,7 @@ export function render(s) {
     <span class="s">"TypeScript"</span>, <span class="s">"SQL"</span>],
   <span class="p">currently</span>: <span class="s">"${esc(s.currently)}"</span>,
 };</code></pre>
+    </div>
     </div>
   </section>
 
